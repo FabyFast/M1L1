@@ -1,0 +1,13 @@
+meme_dict = {
+            "CRINGE": "Qualcosa di eccezionalmente strano o imbarazzante",
+            "LOL": "Una risposta comune a qualcosa di divertente" "COOL" : "indica qualcosa di alla moda fantastico figo calmo o approvato" "pushare" : "si usa quando si attacca l'avversario",
+            }
+parola = input("Scrivi una parola che non capisci (usa solo lettere maiuscole!): ")
+parola = input("Scrivi una parola che non capisci (usa solo lettere maiuscole!): ")
+
+if parola in meme_dict.keys():
+    # Cosa fare se la parola è stata trovata?
+    print(meme_dict[parola])
+else:
+    # Cosa fare se la parola non è stata trovata?
+    print("la parola cercata non è nel mio dizionario")
